@@ -1,0 +1,160 @@
+{
+  "globalTitle": "Para Ti - Ana",
+  "globalDate": "DIC 17 2026",
+  "musicMode": "custom",
+  "customMusicFile": "media_uploads/bg_music_John Mayer - New Light (Official Audio)(MP3_160K)_1.mp3",
+  "customMusicName": "John Mayer - New Light",
+  "scenes": [
+    {
+      "emotion": "Escena 01 • Nostalgia",
+      "timecode": "TC 00:01:14:08",
+      "dateStamp": "13.12.96",
+      "title": "El inicio de todo",
+      "caption": "Fotograma #01 — Cuando empezaste a quedarte en mi mente",
+      "text": "Hay cosas que si se dicen con prisa pierden su forma, como una fotografía que se mueve justo antes del clic.\n\nNo fue de golpe, pero poco a poco empezaste a llamar mi atención de una manera distinta: cada charla contigo se volvió mi parte favorita del día.",
+      "marginNote": "«Quería que este presente se sintiera como encontrar una carta doblada dentro de un libro viejo.»",
+      "mediaType": "image",
+      "mediaFile": "media_uploads/scene_1_Pag1.png",
+      "svgColors": [
+        "#cfa67b",
+        "#875638",
+        "#fff1d0",
+        "ESCENA 01 // NOSTALGIA",
+        "El comienzo de todo"
+      ],
+      "theme": {
+        "bgColor": "#f4ebd9",
+        "cardBg": "#fcf8f0",
+        "textPrimary": "#3b2e28",
+        "textSecondary": "#6e5c53",
+        "accentColor": "#9e6240",
+        "accentSoft": "rgba(158, 98, 64, 0.13)",
+        "borderColor": "#d6c4b2",
+        "scanlineOpacity": "0.11",
+        "vignetteOpacity": "0.24",
+        "isFinal": false
+      }
+    },
+    {
+      "emotion": "Escena 02 • Ternura",
+      "timecode": "TC 00:05:29:14",
+      "dateStamp": "13.12.96",
+      "title": "Pequeños detalles",
+      "caption": "Fotograma #02 — Lo que provoca compartir tiempo contigo",
+      "text": "Son los detalles chiquitos los que más se quedan: la forma en que cuentas tus cosas, tu sentido del humor y cómo una plática sencilla contigo alcanza para alegrarme toda la tarde.\n\nHay conversaciones que se quedan dando vueltas mucho después de cerrar el chat... y las tuyas son exactamente de esas.",
+      "marginNote": "«A veces me sorprendo sonriendo frente a la pantalla sin darme cuenta.»",
+      "mediaType": "image",
+      "mediaFile": "media_uploads/scene_2_Pagina 3.png",
+      "svgColors": [
+        "#ebb47c",
+        "#c26e42",
+        "#fff5dc",
+        "ESCENA 02 // TERNURA",
+        "Luz tibia en días comunes"
+      ],
+      "theme": {
+        "bgColor": "#f7e5d2",
+        "cardBg": "#fffaf3",
+        "textPrimary": "#42291c",
+        "textSecondary": "#7a5440",
+        "accentColor": "#c96a32",
+        "accentSoft": "rgba(201, 106, 50, 0.13)",
+        "borderColor": "#e2c2a8",
+        "scanlineOpacity": "0.10",
+        "vignetteOpacity": "0.22",
+        "isFinal": false
+      }
+    },
+    {
+      "emotion": "Escena 03 • Admiración",
+      "timecode": "TC 00:10:42:03",
+      "dateStamp": "13.12.96",
+      "title": "Lo que admiro de ti",
+      "caption": "Fotograma #03 — Un mundo lleno de Maravillas",
+      "text": "Admiro muchísimo la manera en que miras el mundo, tus locuras, tus ocurrencias, esa valentía y liderazgo que caracterizan tu forma de ser, al igual que tu inteligencia. Eso es lo que más admiro de ti; hasta esa manía tuya de querer tener el control de todo te hace ser más consciente de lo que pasa a tu alrededor.",
+      "marginNote": "«Si pudiera grabar un sonido en esta cinta, sería la curiosidad que da platicar contigo.»",
+      "mediaType": "image",
+      "mediaFile": "media_uploads/scene_3_WhatsApp Image 2026-12-17 at 12.30.05 PM.jpeg",
+      "svgColors": [
+        "#495678",
+        "#273047",
+        "#dce2f5",
+        "ESCENA 03 // ADMIRACIÓN",
+        "Bajo una noche tranquila"
+      ],
+      "theme": {
+        "bgColor": "#e2e6f2",
+        "cardBg": "#f5f7fc",
+        "textPrimary": "#22293b",
+        "textSecondary": "#4d5873",
+        "accentColor": "#4c6499",
+        "accentSoft": "rgba(76, 100, 153, 0.13)",
+        "borderColor": "#bec7de",
+        "scanlineOpacity": "0.09",
+        "vignetteOpacity": "0.22",
+        "isFinal": false
+      }
+    },
+    {
+      "emotion": "Escena 04 • Complicidad",
+      "timecode": "TC 00:15:18:21",
+      "dateStamp": "13.12.96",
+      "title": "Momentos Agradables",
+      "caption": "Fotograma #04 — Guiños y recuerdos compartidos",
+      "text": "Me encanta esa cercanía que se ha ido formando entre nosotros, incluso en las bromas simples o en los momentos donde sobran las explicaciones.\n\nCada recuerdo compartido me deja con las mismas ganas: seguir sumando escenas nuevas a esta cinta, paso a paso.",
+      "marginNote": "«Los momentos y recuerdos son los que uno atesora con tanto anhelo.»",
+      "mediaType": "image",
+      "mediaFile": "media_uploads/scene_4_Pagina$.png",
+      "svgColors": [
+        "#93ab96",
+        "#566e59",
+        "#edf5ee",
+        "ESCENA 04 // COMPLICIDAD",
+        "Lo que solo nosotros entendemos"
+      ],
+      "theme": {
+        "bgColor": "#e4ece3",
+        "cardBg": "#f6faf5",
+        "textPrimary": "#233325",
+        "textSecondary": "#4d6350",
+        "accentColor": "#4e7a55",
+        "accentSoft": "rgba(78, 122, 85, 0.13)",
+        "borderColor": "#bed0bf",
+        "scanlineOpacity": "0.08",
+        "vignetteOpacity": "0.20",
+        "isFinal": false
+      }
+    },
+    {
+      "emotion": "Yo...",
+      "timecode": "TC 00:19:59:29",
+      "dateStamp": "13.12.96",
+      "title": "Lo que quería decirte",
+      "caption": "Fotograma #05 — Sin prisa y con el corazón abierto",
+      "text": "Tal vez suene un poco loco haber armado toda una cinta retro para decirlo, pero preferí ser valiente con ternura antes que callarme algo tan bonito:\n\nMe gustas muchísimo. No escribo esto para pedirte prisa ni respuestas inmediatas, solo porque sentía que merecías saber lo mucho que significas para mí.",
+      "marginNote": "«Pase lo que pase, me alegra infinito haber coincidido contigo.»",
+      "secretPostscript": "P.D. Si fuera por mí, te compraría todos los mazapanes de la rosa cada día, para que sepas cuanto te aprecio ♡",
+      "mediaType": "image",
+      "mediaFile": "media_uploads/scene_5_Collage de fotos vertical viajes simple marrón.png",
+      "svgColors": [
+        "#d69691",
+        "#995753",
+        "#fff0ee",
+        "ESCENA 05 // PARA TI",
+        "De corazón abierto"
+      ],
+      "theme": {
+        "bgColor": "#f4e2e0",
+        "cardBg": "#fdf8f7",
+        "textPrimary": "#3d2222",
+        "textSecondary": "#734a4a",
+        "accentColor": "#b55a57",
+        "accentSoft": "rgba(181, 90, 87, 0.13)",
+        "borderColor": "#dfc0bd",
+        "scanlineOpacity": "0.04",
+        "vignetteOpacity": "0.14",
+        "isFinal": true
+      }
+    }
+  ]
+}
